@@ -1,3 +1,5 @@
+package LeetcodeProblems;
+
 public class Array3 {
     static void printArray(int[] arr) {
         for (int a : arr) {

@@ -1,3 +1,5 @@
+package LeetcodeProblems;
+
 import java.util.HashMap;
 // we want to find the length of longest substring without repeating characters
 public class LongestSubstring {

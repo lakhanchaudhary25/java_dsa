@@ -1,3 +1,5 @@
+package LeetcodeProblems;
+
 public class ValidAnagram {
 // check for valid Anagram
     static boolean isAnagram(String s, String t) {

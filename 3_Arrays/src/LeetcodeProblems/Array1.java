@@ -1,4 +1,5 @@
-import java.lang.reflect.Array;
+package LeetcodeProblems;
+
 import java.util.ArrayList;
 
 public class Array1 {

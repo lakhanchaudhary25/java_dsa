@@ -1,3 +1,5 @@
+package LeetcodeProblems;
+
 import java.util.*;
 
 public class Array2 {
