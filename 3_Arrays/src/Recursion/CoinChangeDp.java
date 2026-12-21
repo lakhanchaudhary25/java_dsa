@@ -1,4 +1,4 @@
-package Recursion.Strings;
+package Recursion;
 
 import java.util.Arrays;
 
