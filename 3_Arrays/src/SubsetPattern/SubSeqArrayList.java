@@ -8,7 +8,7 @@ public class SubSeqArrayList {
 
     static void main() {
         ArrayList<String> arr= new ArrayList<>();
-        arr=subSeq(" ", "abc",arr);
+        arr=subSeq(" ", "aba",arr);
         System.out.println(arr);
         }
 
